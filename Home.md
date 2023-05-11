@@ -53,10 +53,16 @@ Manejo de errores o excepciones Parte 1 y parte 2 <br/>
 1.7 Cerramos la conexión y la consulta<br/>
 
 `SEMANA 5` <br/>
-Registros con Postgresql y PythonLección<br/>
 
-
-
+5.1 Uso de with y psycopg2<br/>
+5.2 Función fetchone en psycopg2<br/>
+5.3 Función fechall en psycopg2 Parte 1 y 2<br/>
+5.4 Insertar un registro con psycopg2<br/>
+5.5 Insertar varios registros<br/>
+5.6 Actualizar o modificar un registro<br/>
+5.7 Actualizar o modificar varios registros<br/>
+5.8 Eliminar un registro<br/>
+5.9 Eliminar varios registros<br/>
 
 
 
@@ -64,13 +70,34 @@ Registros con Postgresql y PythonLección<br/>
 JAVASCRIPT
 
 `SEMANA 1` <br/>
- CiclosLección<br/>
 
+1.1 Ciclo  <br/>
+1.2 Ciclo do  <br/>
+1.3 Ciclo  <br/>
+1.4 Palabra reservada Break <br/>
+1.5 Palabra reservada  <br/>
+1.6 Etiquetas  <br/>
+ 
 `SEMANA 2`<br/>
-Arreglos<br/>
+1.1 Arreglos en JavaScript<br/>
+1.2 Recorremos los elementos de un arreglo<br/>
+1.3 Modificamos los elementos<br/>
+1.4 Preguntar si es un Array<br/>
+
 
 `SEMANA 3`<br/>
- Funciones<br/>
+
+1.1 Introducción a Funciones<br/>
+1.2 Palabra <br/>
+1.3 Funciones de tipo expresión<br/>
+1.4 Funciones de tipo self y <br/>
+1.5 Tipos de datos en una función<br/>
+1.6  Funciones flecha<br/>
+1.7 Argumentos y parámetros<br/>
+1.8 Concepto <br/>
+1.9 Paso por valor<br/>
+1.9.1 Paso por referencia<br/>
+
 
 `SEMANA 4`<br/>
 1.1 Introducción a los Objetos en JavaScript Parte 1 y 2<br/>
@@ -80,17 +107,67 @@ Arreglos<br/>
 1.5 Agregar y eliminar propiedades de los Objetos<br/>
 1.6 Ejecutamos desde el navegador<br/>
 1.7 Distintas formas de imprimir un Objeto con: Object.values()  y JSON.stringify()<br/>
+
+
 `SEMANA 5`<br/>
+
+
+5.1 Métodos get y set Parte 1 y 2<br/>
+5.2 Constructores de objetos<br/>
+5.3 Agregar métodos al constructor del objeto<br/>
+5.4 Distintas formas de crear objetos<br/>
+5.5 El uso de prototype<br/>
+5.6 El uso de call<br/>
+5.7 El uso de apply<br/>
+
 `SEMANA 6`<br/>
 
 
 
 JAVA
 `SEMANA 1` <br/>
+1.1 Diagrama de Clase UML para este laboratorio: Tienen como tarea hacer este diagrama en VSC, aquí es donde creamos la clase padre <br/>
+1.2 Creamos la clase hija Raton y la clase Teclado<br/>
+1.3 Creamos la clase Monitor<br/>
+1.4 Creamos la clase Computadora<br/>
+1.5 Creamos la clase Orden: Parte 1 y 2 <br/>
+1.6 Comenzamos las pruebas creando objetos de cada clase y las agregamos a la lista de Orden: Parte 1, 2 y 3<br/>
+
 `SEMANA 2`<br/>
+
+1.1 Argumentos variables<br/>
+1.2 Manejo de Enumeraciones (enum)<br/>
+1.3 Pruebas de enum, con la creación de enum Continentes<br/>
+1.4 Manejo de bloques de código<br/>
+1.5 Documento para leer:<br/>
+
 `SEMANA 3`<br/>
+
+1.1 Manejo del forEach Parte 1 y 2<br/>
+1.2 Autoboxing y Unboxing Parte 1 y 2<br/>
+1.3 Modificadores de acceso <br/>
+1.4 Modificadores de acceso <br/>
+1.5 Modificadores de acceso default o <br/>
+1.6 Modificador de acceso <br/>
+
+
+
 `SEMANA 4`<br/>
+
+1.1 Sobreescritura de métodos <br/>
+1.2 Ejercicio: Sobreescritura de métodos Overriding Parte 1 y 2
+1.3 Polimorfismo Parte 1 y 2
+1.4 Polimorfismo paso a paso
+a1.5 Ejercicio con instanceof Parte 1 y 2
+
 `SEMANA 5`<br/>
+
+5.1 Conversión de objetos (Casting)<br/>
+5.2 Pruebas con Downcasting y Upcasting: Parte 1 y 2 <br/>
+5.3 Creamos la clase <br/>
+5.4 Hashcode y <br/>
+5.5 Clases Abstractas (abstract) Parte 1, 2 y 3<br/>
+
 `SEMANA 6`<br/>
 
 
