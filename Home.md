@@ -9,7 +9,15 @@
      Javascript   
    
  Programacion III  <br> 
-     Java
+     Java <br/>
+
+<br/>
+<br/>
+<br/>
+
+
+
+
 
 
 
@@ -17,7 +25,7 @@
 PYTHON
 
 
- `SEMANA 1`  <br/>
+ `CLASE 1`  <br/>
 Manejo de errores o excepciones Parte 1 y parte 2 <br/>
 1.2 Procesamiento de excepciones<br/>
 1.3 Procesar clases de exception más específicas<br/>
@@ -25,7 +33,7 @@ Manejo de errores o excepciones Parte 1 y parte 2 <br/>
 1.5 Bloques else y finally al manejar excepciones<br/>
 1.6 Creación de clases de Exception personalizadas<br/>
 
-`SEMANA 2`  <br/>
+`CLASE 2`  <br/>
 
 1.1 Introducción a lo que es el manejo de archivos<br/>
 1.2 Especificar el juego de caracteres de un archivo de texto<br/>
@@ -34,7 +42,7 @@ Manejo de errores o excepciones Parte 1 y parte 2 <br/>
 1.5 Uso de with, archivos y contexto Manager Parte 1<br/>
 1.6 Uso de with, archivos y contexto Manager Parte 2<br/>
 
-`SEMANA 3` <br/>
+`CLASE 3` <br/>
 1.1 Laboratorio final: Catálogo de peliculas<br/>
 1.2 Creación de la clase: Película<br/>
 1.3 Creación de la clase: catalogo_peliculas<br/>
@@ -42,7 +50,7 @@ Manejo de errores o excepciones Parte 1 y parte 2 <br/>
 1.5 Comenzamos con las pruebas ingresando las otras clases, parte 1<br/>
 1.6 Comenzamos con las pruebas ingresando las otras clases, parte 2<br/>
 
-`SEMANA 4` <br/>
+`CLASE 4` <br/>
 
 1.1 Instalación de Postgresql en window, investigar la instalación en otros sistemas<br/>
 1.2 Creamos un base de datos llamada prueba_bd y cargamos una tabla con sus columnas<br/>
@@ -52,7 +60,7 @@ Manejo de errores o excepciones Parte 1 y parte 2 <br/>
 1.6 Conexión hacia la base de datos en Python con el método fetchall()<br/>
 1.7 Cerramos la conexión y la consulta<br/>
 
-`SEMANA 5` <br/>
+`CLASE 5` <br/>
 
 5.1 Uso de with y psycopg2<br/>
 5.2 Función fetchone en psycopg2<br/>
@@ -64,6 +72,23 @@ Manejo de errores o excepciones Parte 1 y parte 2 <br/>
 5.8 Eliminar un registro<br/>
 5.9 Eliminar varios registros<br/>
 
+`CLASE 6` <br/>
+6.1 Corrección de mensajes de error en Postgres: Parte 1 y 2 <br/>
+6.2 Manejo de transacciones (Manualmente): Parte 1, 2, 3 y 4 <br/>
+6.3 Manejo de transacciones con with (Automáticamente) <br/>
+
+
+`CLASE 7` <br/>
+7.1 Explicación con el diagrama de clase UML (Tarea: hacer el diagrama UML) <br/>
+7.2 Manejo de logging: Parte 1 <br/>
+7.3 Manejo de logging: Parte 2 <br/>
+
+
+`CLASE 8` <br/>
+8.1 Creación de la Clase Persona <br/>
+8.2 Prueba de la Clase Persona <br/>
+8.3 Creación de la Clase Conexion: Parte 1, 2 y 3 <br/>
+8.4 Comienzo de la creación de la Clase PersonaDAO <br/>
 
 
 
@@ -122,6 +147,7 @@ JAVASCRIPT
 
 `SEMANA 6`<br/>
 
+SEMANA 6` <br/>
 
 
 JAVA
@@ -155,10 +181,10 @@ JAVA
 `SEMANA 4`<br/>
 
 1.1 Sobreescritura de métodos <br/>
-1.2 Ejercicio: Sobreescritura de métodos Overriding Parte 1 y 2
-1.3 Polimorfismo Parte 1 y 2
-1.4 Polimorfismo paso a paso
-a1.5 Ejercicio con instanceof Parte 1 y 2
+1.2 Ejercicio: Sobreescritura de métodos Overriding Parte 1 y 2 <br/>
+1.3 Polimorfismo Parte 1 y 2 <br/>
+1.4 Polimorfismo paso a paso <br/>
+a1.5 Ejercicio con instanceof Parte 1 y 2 <br/>
 
 `SEMANA 5`<br/>
 
