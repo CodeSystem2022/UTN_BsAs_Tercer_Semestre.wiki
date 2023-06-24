@@ -91,6 +91,21 @@ Manejo de errores o excepciones Parte 1 y parte 2 <br/>
 8.4 Comienzo de la creación de la Clase PersonaDAO <br/>
 
 
+`CLASE 9` <br/>
+
+9.1 En la clase PersonaDao: método seleccionar <br/>
+9.2 Prueba método seleccionar <br/>
+9.3 Método Insertar <br/>
+9.4 Método Actualizar <br/>
+9.5 Método Eliminar <br/>
+9.6 Haciendo pruebas y eliminando errores <br/>
+
+
+
+`CLASE 10` <br/>
+10.1 POOL DE CONEXIONES CON PYTHON Y POSTGRESQL: Parte 1 y 2 <br/>
+10.2 Obtener una conexión a partir del Pool: Parte 1 y 2 <br/>
+10.3 Pruebas creando objetos del Pool de conexiones <br/>
 
 JAVASCRIPT
 
@@ -147,7 +162,46 @@ JAVASCRIPT
 
 `SEMANA 6`<br/>
 
-SEMANA 6` <br/>
+6.1 Sintaxis de Clases en JavaScript: Parte 1 y 2<br/>
+6.2 Método Get y Set: Parte Get y Parte Set<br/>
+6.3 hoisting y clases: Parte 1 y 2<br/>
+6.4 Herencia: Parte 1 y 2<br/> 
+
+`SEMANA 7` <br/>
+
+7.1 Heredar métodos <br/>
+7.2 Sobreescritura <br/>
+7.3 Clase Object, toString, sobreescritura y Polimorfismo <br/>
+
+
+
+`SEMANA 8` <br/>
+
+8.1 Palabra static con métodos: Parte 1 y 2 <br/>
+8.2 Atributos estáticos <br/>
+8.3 Atributos estáticos vs No estáticos <br/>
+8.4 Uso de la palabra static: Parte 1 y 2 <br/>
+8.5 Creación de constantes estática <br/>
+
+`SEMANA 9` <br/>
+
+9.1 Introducción a lo que es la herencia en JavaScript <br/>
+9.2 Creación de la Clase Persona <br/>
+9.3 Creación de la Clase Empleado <br/>
+9.4 Creación de la Clase Cliente <br/>
+9.5 Cargando todo en una sola plantilla <br/>
+9.6 Prueba Clase Persona <br/>
+9.7 Prueba Clase Empleado <br/>
+9.8 Prueba Clase Cliente <br/>
+
+
+`SEMANA 10` <br/>
+
+10.1 Introducción al sistema de ventas <br/>
+10.2 Creamos la Clase Producto -> Usamos Template Literals <br/>
+10.3 Prueba de la Clase Producto <br/>
+10.4 Creamos la Clase Orden -> Parte 1 y 2 <br/>
+10.5 Pruebas con la relación de Agregación <br/>
 
 
 JAVA
@@ -196,12 +250,54 @@ a1.5 Ejercicio con instanceof Parte 1 y 2 <br/>
 
 `SEMANA 6`<br/>
 
+6.1 Hoy veremos Docker: Instalación en Windows <br/>
+6.2 Instalación en Linux y comienzo de curso Docker: Canal Pelado Nerd <br/>
+6.3 Curso profundo de Docker: Canal HolaMundo (Recomendado) <br/>
+6.4 La explicación que se necesita para Docker: Canal Ringa Tech <br/>
+6.5 Por qué separar tus contenedores en Docker <br/>
+
+`SEMANA 7`<br/>
+7.1 Manejo de Interfaces Parte 1 <br/>
+7.2 Manejo de Interfaces Parte 2 <br/>
+7.3 Manejo de Interfaces Parte 3 <br/>
+7.4 Manejo de Interfaces Parte 4 <br/>
+7.5 Pruebas: Parte 1 y 2 <br/>
+
+
+`SEMANA 8`<br/>
+8.1 Introducción a JavaBeans -> Creación del JavaBeans <br/>
+8.2 Pruebas del JavaBeans <br/>
+8.3 Comenzamos Con Excepciones -> Parte 1, 2 , 3 y 4 <br/>
+8.4 Creamos nuestra propia excepción -> Parte 1, 2 y 3 <br/>
+8.5 Comenzamos a hacer pruebas con RuntimeException (unchecked) <br/>
+8.6 Agregamos el finally y catch <br/>
 
 
 
+`SEMANA 9`<br/>
+
+9.1 Instalación de Intellij y abrimos el primer archivo <br/>
+9.2 Definiendo las variables <br/>
+9.3 Ponemos la entrada de información <br/>
+9.4 Cargamos el menú <br/>
+9.5 Agregamos el switch <br/>
+9.6 Ciclo y su salida con break <br/>
+9.7 Agregamos try catch para las excepciones <br/>
+9.8 Factorizamos el código a través del método mostrarMenu <br/>
+9.9 Función ejecutarOperacion y pruebas <br/>
 
 
+`SEMANA 10`<br/>
+10.1 UML y Introducción a la aplicación de Listar Personas <br/>
+10.2 Creación de la clase Persona -> Parte 1, 2 y 3 <br/>
+10.3 Creamos el Menu -> Parte 1 y 2 <br/>
+10.4 Agregamos el try catch y el método ejecutarOperación() Incorporamos lambda y el método por referencia    <br/>           
 
+`SEMANA 11`<br/>
 
-                                                                          
+11.1 Instalación MySQL
+11.2 Diferentes Querys en MySQL -> Parte 1 y 2
+11.3 Sincronizamos con Maven y agregamos la dependencia -> Parte 1 y 2
+11.4 Creamos la Clase Conexion -> Parte 1 y 2
+                                                           
  
