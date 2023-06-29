@@ -107,6 +107,15 @@ Manejo de errores o excepciones Parte 1 y parte 2 <br/>
 10.2 Obtener una conexión a partir del Pool: Parte 1 y 2 <br/>
 10.3 Pruebas creando objetos del Pool de conexiones <br/>
 
+
+`CLASE 10` <br/>
+11.1 Método liberarConexion()<br/>
+11.2 Método cerrarConexiones()<br/>
+11.3 Creamos la Clase CursorDelPool -> Parte 1 y 2<br/>
+11.4 Pruebas del CursorDelPool -> Parte 1 y 2<br/>
+11.5 Pruebas de personaDAO -> Parte 1 y 2<br/>
+
+
 JAVASCRIPT
 
 `SEMANA 1` <br/>
@@ -204,7 +213,7 @@ JAVASCRIPT
 10.5 Pruebas con la relación de Agregación <br/>
 
 
-JAVA
+JAVA<br/>
 `SEMANA 1` <br/>
 1.1 Diagrama de Clase UML para este laboratorio: Tienen como tarea hacer este diagrama en VSC, aquí es donde creamos la clase padre <br/>
 1.2 Creamos la clase hija Raton y la clase Teclado<br/>
@@ -299,5 +308,17 @@ a1.5 Ejercicio con instanceof Parte 1 y 2 <br/>
 11.2 Diferentes Querys en MySQL -> Parte 1 y 2
 11.3 Sincronizamos con Maven y agregamos la dependencia -> Parte 1 y 2
 11.4 Creamos la Clase Conexion -> Parte 1 y 2
+
+`SEMANA 12`<br/>
+12.1 Creamos la Clase entidad Estudiante<br/>
+12.2 Listado de estudiantes con la Clase EstudianteDAO -> Parte 1, 2, 3 y 4<br/>
+12.3 Comenzamos con las pruebas del método listarEstudiantes() -> solucionamos algunos errores de conexión<br/>
+12.4 Creamos en PersonaDAO() el método -> fin by id (buscarEstudiantePorId())<br/>
+12.5 Hacemos las pruebas del método -> buscarEstudiantePorId()<br/>
+12.6 Método agregarEstudiante() -> Parte 1 y 2<br/>
+12.7 Comenzamos con las pruebas del Método -> agregarEstudiante() Parte 1 y 2<br/>
+12.8 Agregamos el método -> modificarEstudiante()<br/>
+12.9 Comenzamos con las pruebas del método -> modificarEstudiante()<br/>
+
                                                            
  
